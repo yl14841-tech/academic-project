@@ -5,4 +5,4 @@ View my individual [website](https://i6.cims.nyu.edu/~yl14841/me/)
 
 **Merry Christmas!** :snowman: :gift: :christmas_tree:
 
-**Whish you a happy holiday!** :star:
+*Wish you a happy holiday!* :star:
